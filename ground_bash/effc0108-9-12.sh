@@ -1,0 +1,16 @@
+#2025-01-08
+#Login
+/usr/bin/curl -sS -XPOST -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -d 'nextProcess=ログイン' -d 'MEMBER_NO=1424094' -d 'EMAIL=aonori2@gmail.com' -c /home/ec2-user/environment/cookie -o /tmp/cmd1 https://tokorozawa-kokuu-com.prm-ssl.jp/ground/login.php
+
+#Search
+/usr/bin/curl -sS -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -c /home/ec2-user/environment/cookie -b /home/ec2-user/environment/cookie -o /tmp/cmd2 https://tokorozawa-kokuu-com.prm-ssl.jp/ground/
+
+#Top
+/usr/bin/curl -c /home/ec2-user/environment/cookie -b /home/ec2-user/environment/cookie -XPOST -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -d 'nextProcess=search' -d 'RESERVE[SEARCH][FROM]=2025-01-08' -d 'RESERVE[SEARCH][TO]=2025-01-08'  -d 'RESERVE[RESERVE][2025-01-08][11111100][9]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][10]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][11]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][12]=1' https://tokorozawa-kokuu-com.prm-ssl.jp/ground/reserve.php -o /tmp/cmd3
+
+#Time
+/usr/bin/curl -XPOST -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -d 'nextProcess=confirm'  -d 'RESERVE[RESERVE][2025-01-08][11111100][9]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][10]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][11]=1' -d 'RESERVE[RESERVE][2025-01-08][11111100][12]=1' https://tokorozawa-kokuu-com.prm-ssl.jp/ground/reserve.php  -c /home/ec2-user/environment/cookie -b /home/ec2-user/environment/cookie -o /tmp/2025-01-08-9-tes4
+
+#Finish
+ curl  -H 'sec-ch-ua: "Chromium";v="128", "Not;A=Brand";v="24", "Google Chrome";v="128"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: "Windows"' -H 'sec-fetch-dest: document' -H 'sec-fetch-mode: navigate' -H 'sec-fetch-site: same-origin' -H 'sec-fetch-user: ?1' -H 'upgrade-insecure-requests: 1' -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -H 'accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'accept-encoding: gzip, deflate, br, zstd' -H 'accept-language: ja,en-US;q=0.9,en;q=0.8'   -H 'content-length: 18'  -sS -L -XPOST -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36' -d 'nextProcess=finish' https://tokorozawa-kokuu-com.prm-ssl.jp/ground/reserve.php  -c /home/ec2-user/environment/cookie  -b /home/ec2-user/environment/cookie  -o /tmp/2025-01-08-9-cmd5
+

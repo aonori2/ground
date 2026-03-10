@@ -1,0 +1,12 @@
+./full.php 2024-09-01 09 >> f01.sh
+./full.php 2024-09-01 10 >> f01.sh
+./full.php 2024-09-01 11 >> f01.sh
+./full.php 2024-09-01 12 >> f01.sh
+./full.php 2024-09-01 13 >> f01.sh
+./full.php 2024-09-01 14 >> f01.sh
+./full.php 2024-09-01 15 >> f01.sh
+./full.php 2024-09-01 16 >> f01.sh
+./full.php 2024-09-01 17 >> f01.sh
+./full.php 2024-09-01 18 >> f01.sh
+./full.php 2024-09-01 19 >> f01.sh
+./full.php 2024-09-01 20 >> f01.sh
