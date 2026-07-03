@@ -35,10 +35,10 @@ number1="500002794"
 url="https://www.saisuta-club.com"
 
 echo "#Login"
-echo "/usr/bin/curl -sS -XPOST -A '$agnt' -d 'nextProcess=ログイン' -d 'MEMBER_NO=1424094' -d 'EMAIL=$aonori2' -c /home/cmnfsqpx/ground/ground_bash_sai/cookie -o /tmp/sai/cmd1 $url/login.php"
+echo "/usr/bin/curl -sS -XPOST -A '$agnt' -d 'nextProcess=ログイン' -d 'MEMBER_NO=$number1' -d 'EMAIL=$aonori2' -c /home/cmnfsqpx/ground/ground_bash_sai/cookie -o /tmp/sai/cmd1 $url/login.php"
 
 ###########
-#/usr/bin/curl -sS -XPOST -A '$agnt' -d 'nextProcess=ログイン' -d 'MEMBER_NO=1424094' -d 'EMAIL=$aonori2' -c /home/cmnfsqpx/ground/ground_bash_sai/cookie -o /dev/null $url/login.php
+#/usr/bin/curl -sS -XPOST -A '$agnt' -d 'nextProcess=ログイン' -d 'MEMBER_NO=$number1' -d 'EMAIL=$aonori2' -c /home/cmnfsqpx/ground/ground_bash_sai/cookie -o /dev/null $url/login.php
 
 #sleep 1
 
