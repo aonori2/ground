@@ -1,9 +1,0 @@
-sh f05.sh
-sh f06.sh
-sh f12.sh
-sh f13.sh
-sh f14.sh
-sh f19.sh
-sh f20.sh
-sh f26.sh
-sh f27.sh

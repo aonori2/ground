@@ -2,7 +2,7 @@ sleep 2;
 res="999";
 old="999";
 day=`date -d "+1 month" +%Y-%m-`
-for i in `ls -la /tmp/$day* | grep " 14[0-9][0-9][0-9] " | cut -d"/" -f2-100`;
+for i in `ls -la /tmp/$dayy??-[0-1][0-9]* | grep " 14[0-9][0-9][0-9] " | cut -d"/" -f2-100`;
 do
 a=$d$h;
 d=`echo $i | cut -d"-" -f3`
